@@ -1,0 +1,8 @@
+﻿.azure/
+.terraform/
+*.tfstate
+*.tfstate.*
+.env
+*.pem
+*.key
+cred-*.json
