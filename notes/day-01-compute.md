@@ -1,13 +1,14 @@
-#Downloading Azure CLI, github CLI and configuring it in powershell
+\#Downloading Azure CLI, github CLI and configuring it in powershell
 
-#Added assosiated branches and folders within this repository and pushed the document into the git.
+\#Added assosiated branches and folders within this repository and pushed the document into the git.
 
 
 
 Commands are as follows:
 
 
-#Installing Git, VS Code, Azure CLI and GitHub CLI.
+
+\#Installing Git, VS Code, Azure CLI and GitHub CLI.
 
 \#For Windows (PowerShell)
 
@@ -20,7 +21,8 @@ winget install Microsoft.AzureCLI
 winget install GitHub.cli
 
 
-#Telling git who you are and signing in to Github and Azure.
+
+\#Telling git who you are and signing in to Github and Azure.
 
 git config --global user.name "Your Name"
 
@@ -35,7 +37,8 @@ az login               # sign in to Azure
 az bicep install       # installs the Bicep compiler
 
 
-#Creating the repository and a tidy skeleton, then push to git.
+
+\#Creating the repository and a tidy skeleton, then push to git.
 
 gh repo create azure-cloud-portfolio --public --clone --add-readme
 
@@ -52,7 +55,8 @@ git commit -m "chore: repository skeleton"
 git push
 
 
-#Learning the daily loop: branch, commit, push, pull request, squash merge and to use it everyday
+
+\#Learning the daily loop: branch, commit, push, pull request, squash merge and to use it everyday
 
 git switch -c day-01-compute-notes
 
@@ -71,10 +75,4 @@ gh pr merge --squash --delete-branch
 git switch main
 
 git pull
-
-
-
-
-
-
 
