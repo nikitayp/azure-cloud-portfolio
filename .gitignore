@@ -1,4 +1,4 @@
-﻿.azure/
+.azure/
 .terraform/
 *.tfstate
 *.tfstate.*
