@@ -9,3 +9,22 @@ Hands-on lab
 	• Run ping and traceroute (or tracert) to a public site and read each hop.
 	• Check your answers with any online subnet calculator.
 Read Networking basics
+
+
+
+OSI models:
+
+Application layer - human computer interaction, application access the network services
+Presentation layer - ensures data is in usable format and encryption of data occurs here
+Session layer- maintains connections and is responsible for controlling ports and sessions
+Transport layer- transmits data using transmission protocols including TCP and UDP
+Network layer - decides which physical path will the data take
+Data link layer- defines the format of data on the network
+Physical layer- transmits raw bit stream over the physical medium
+
+TCP/IP model/ Internet Protocol Suite:
+
+Application layer: combines session, presentation and application layer.
+Transport layer
+Network access/link layer: combines physical layer, data link layer and network layer
+
